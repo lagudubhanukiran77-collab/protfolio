@@ -1,0 +1,12 @@
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vercel/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+backend/.env
+backend/instance/*.db
+tests/__pycache__/
+.DS_Store
