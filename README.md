@@ -35,4 +35,3 @@ Personal portfolio for **Bhanu Kiran**, Aspiring Data Analyst & B.Tech Data Scie
 ## Testing
 - **Backend API Suite:** `python -m pytest tests/test_backend.py -v`
 - **End-to-End Browser & Visual Verification:** `python tests/e2e_verify.py`
-"# protfolio" 
